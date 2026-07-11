@@ -1,0 +1,13 @@
+# Supabase connection (Client + Server)
+NEXT_PUBLIC_SUPABASE_URL="your-supabase-url"
+NEXT_PUBLIC_SUPABASE_ANON_KEY="your-supabase-anon-key"
+
+# Supabase Server-Only (Admin)
+SUPABASE_SERVICE_ROLE_KEY="your-supabase-service-role-key"
+
+# Prisma Database Connections
+# Connect to Supabase via connection pooling with Supavisor.
+DATABASE_URL="postgresql://postgres.[YOUR-PROJECT-REF]:[YOUR-PASSWORD]@aws-0-us-west-1.pooler.supabase.com:6543/postgres?pgbouncer=true"
+
+# Direct connection to the database. Used for migrations.
+DIRECT_URL="postgresql://postgres.[YOUR-PROJECT-REF]:[YOUR-PASSWORD]@aws-0-us-west-1.pooler.supabase.com:5432/postgres"
